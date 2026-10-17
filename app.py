@@ -1,4 +1,4 @@
-from flask import Flask, render_template_string, send_from_directory, url_for
+from flask import Flask, render_template_string, request, send_from_directory, url_for
 import os
 
 app = Flask(__name__)
@@ -599,6 +599,16 @@ def download_cv():
         return send_from_directory(folder, filename, as_attachment=True)
     else:
         return "CV file not found on the server.", 404
+
+@app.route('/cv.pdf')
+def cv_pdf():
+    return send_from_directory(os.getcwd(), 'Omar_Elsharoud_CV.pdf')
+
+@app.after_request
+def allow_cv_cors(resp):
+    if request.path in ('/download-cv', '/cv.pdf'):
+        resp.headers['Access-Control-Allow-Origin'] = '*'
+    return resp
 
 if __name__ == '__main__':
     app.run(debug=True, host='127.0.0.1', port=5000)
