@@ -75,6 +75,24 @@ portfolio = {
             ]
         },
         {
+            "title": "GarageUp",
+            "items": [
+                "Built GarageUp (garageup.co.uk), a multi-tenant SaaS platform that gives independent garages their own website and back office from one codebase, each on its own subdomain or custom domain with its data isolated in separate tables and upload folders. Stack: PHP and MySQL back end, React 19 + TypeScript + Vite + Tailwind admin, PHPUnit and Vitest tests.",
+                "Customer website with an instant quote form and vehicle registration lookup via the DVSA API, online price lists with tyre search by registration, and itemised quotes that customers accept online before booking a drop-off date.",
+                "Mobile-friendly back office: a job pipeline from enquiry to completion, a quote builder with parts, labour, VAT and discounts, quotes and invoices sent by email or WhatsApp with PDFs, part payments, stock tracking, and owner, manager, office and mechanic roles with per-person permissions and sign-in history.",
+                "First built as a single-garage install for Atlas Motorcare (Port Talbot), then extended with a platform mode, sales site and platform admin for onboarding garages; hosted on a self-managed Ubuntu VPS behind Caddy with automatic HTTPS for every garage address."
+            ]
+        },
+        {
+            "title": "CF Dragons FC Website & CRM",
+            "items": [
+                "Built and run the website, back office and CRM for CF Dragons FC (cfdragons.co.uk), a Cardiff football club: a Match Centre with fixtures, results and line-ups, a live match mode where a volunteer updates the score from their phone, squads and player profiles, news, a kit shop and sponsorship packages.",
+                "Player registration with per-squad fees, instalments and discount codes, and online payments through Stripe and GoCardless (Pay by Bank) confirmed by webhooks, covering registrations, fines, donations and shop orders.",
+                "Club Office admin with a contact-based CRM and sponsor pipeline, branded automated emails and season mail-outs sent from the club's own account (credentials stored encrypted), a shared IMAP/SMTP mailbox, WhatsApp training messages and match reminders, and subscribable iCal fixture calendars.",
+                "Node.js / Express reference server plus a PHP 8.3 production build serving the same API and SQLite database, both checked by the same API test suite; deployed to a self-managed Ubuntu VPS behind Caddy with Postfix and DKIM-signed email."
+            ]
+        },
+        {
             "title": "AccomFix",
             "items": [
                 "Developed a full-stack web application utilising the LAMP stack (PHP, MySQL, Apache, HTML/CSS/JS) to streamline automated maintenance reporting and triage workflows within the student housing sector.",

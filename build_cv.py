@@ -64,7 +64,8 @@ para("Software Engineer with experience delivering enterprise business solutions
      "contributed to annual recurring billing automation, Dynamics customer-service enhancements, a warehouse "
      "ticketing system, a contract-import integration and the AssetTrack asset management platform, taking "
      "solutions from design through UAT to production with Azure DevOps CI/CD. Independently built and "
-     "maintain the Dar Ul Isra and Bayan Academy websites, including online registration and card payments. "
+     "run GarageUp, a multi-tenant SaaS platform for independent garages, the CF Dragons FC website and CRM, "
+     "and the Dar Ul Isra and Bayan Academy websites, including online registration and card payments. "
      "BSc (Hons) Software Engineering graduate with a strong grounding in the full SDLC, secure systems and testing.", after=2)
 
 heading("Technical Toolkit")
@@ -89,7 +90,8 @@ for ex in p["experience"][1:]:
     for h in ex["highlights"]: bullet(h)
 
 heading("Technical Projects")
-order = ["Bayan Academy Website", "Dar Ul Isra Platform", "Align", "WhatsApp AI Automation SaaS", "AccomFix",
+order = ["Bayan Academy Website", "Dar Ul Isra Platform", "Align", "GarageUp", "CF Dragons FC Website & CRM",
+         "WhatsApp AI Automation SaaS", "AccomFix",
          "CampusTasker", "QuizCraft", "Mental Health Support Platform"]
 byt = {x["title"]: x for x in p["projects"]}
 for t in order:
